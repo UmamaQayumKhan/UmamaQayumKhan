@@ -27,6 +27,8 @@ What connects both is rigorous evaluation. My projects ship with golden-set eval
 - 💼 **Now:** Data Science Intern at **10Pearls Pakistan**
 - 🔬 **Researching:** privacy-preserving ML, federated learning and reliable computer vision under distribution shift
 - 📄 **Paper:** co-authored *Huntington's Disease Detection and Severity Grading Using Federated Learning and Agentic AI*, submitted to AI2ML 2026
+- 🔁 **Reproduced:** 5 NeurIPS 2026 medical-AI papers in the [NeurIPS 2026 × Hugging Face ML Intern Reproduction Hackathon](https://github.com/UmamaQayumKhan/neurips2026-medical-ai-reproductions)
+- 🛰️ **Built:** [AstroCare](https://github.com/UmamaQayumKhan/AstroCare), explainable health monitoring for deep-space crews, for the NASA Space Apps Challenge 2026
 - 🧪 **Before:** AI/ML Intern at **KodexByte** (Houston, TX, remote), Junior AI/ML Associate at **Tecwyze SMC / RevivingCare**, and Research Assistant at **Iqra University**
 - 🏅 **Certified:** Oracle OCI AI Foundations Associate and OCI Generative AI Professional
 - 🤝 **Open to:** AI/ML Engineer roles and research collaborations in healthcare AI and trustworthy ML
@@ -80,6 +82,36 @@ I apply the same standards to my projects, especially when the honest number is 
 - **Scaffold splitting:** on MoleculeNet BBBP it exposed a +0.073 ROC-AUC inflation from molecular-series leakage, and I added calibration analysis (ECE 0.046)
 - **Subject-wise validation:** leave-one-subject-out testing on EEG revealed a 28-point accuracy gap that random-window splits hide
 - **Statistical testing:** EvalForge reports bootstrap and Wilson confidence intervals and uses McNemar tests, so a change only counts as an improvement when the evidence supports it
+
+---
+
+## 🏆 Hackathons & challenges
+
+### 🔁 NeurIPS 2026 × Hugging Face ML Intern Reproduction Hackathon · Dec 2026
+
+**[neurips2026-medical-ai-reproductions](https://github.com/UmamaQayumKhan/neurips2026-medical-ai-reproductions)** · [Hugging Face](https://huggingface.co/UmamaQayumKhan)
+
+I reproduced the central claims of five NeurIPS 2026 papers on trustworthy AI in healthcare, running each experiment with Hugging Face's ML Intern agent on Hugging Face Jobs GPUs and publishing all code, pinned environments, logs, results and raw agent traces.
+
+| Paper | Verdict | Result |
+|---|---|---|
+| [Medmarks](https://arxiv.org/abs/2605.01417): medical LLM benchmark suite | ✅ Verified | All 6 reported accuracies reproduced within ±0.01 |
+| [MindGuard](https://arxiv.org/abs/2602.00950): mental-health chatbot guardrails | ✅ Verified | All 4 models match to ~3 decimals; found an undocumented scoring detail |
+| [ECG-Reasoning-Benchmark](https://arxiv.org/abs/2603.14326) | ✅ Verified | Same diagnose-without-reasoning pattern on a 180-case subset |
+| [MedVIGIL](https://arxiv.org/abs/2605.07919): medical VLMs under broken visual evidence | ⚠️ Inconclusive | HuatuoGPT-Vision half matches exactly (31.5% silent failures) |
+| [Pathology FMs vs multimodal LLMs](https://arxiv.org/abs/2609.32876) | ⚠️ Inconclusive | Midnight baseline did not reproduce (0.427 vs 0.640) |
+
+Interactive explainers: [When should a medical AI say "I can't tell"?](https://huggingface.co/spaces/UmamaQayumKhan/medvigil-silent-failure-explainer) · [Why one word moved AUROC from 0.915 to 0.953](https://huggingface.co/spaces/UmamaQayumKhan/mindguard-token-scoring-explainer)
+
+`Reproducibility` `Medical AI` `LLM Evaluation` `Vision-Language Models` `Hugging Face`
+
+### 🛰️ NASA Space Apps Challenge 2026 · AstroCare
+
+**[AstroCare](https://github.com/UmamaQayumKhan/AstroCare)** · Challenge: *Create Health Monitoring Software for Astronauts on Space Missions*
+
+Explainable, offline-first health monitoring for deep-space crews, where a Mars communication delay can approach 22 minutes one way. AstroCare learns each crew member's personal baseline, detects gradual drift with robust trends, explains exactly which rule raised each alert, and prepares structured SBAR handovers for the next ground-contact window. It also visualises the real NASA OSDR OSD-575 / Inspiration4 blood-chemistry dataset against each astronaut's baseline.
+
+`React` `TypeScript` `FastAPI` `scikit-learn` `NASA OSDR` `Healthcare AI`
 
 ---
 
